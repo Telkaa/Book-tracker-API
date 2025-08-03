@@ -1,0 +1,30 @@
+[
+  {
+    "title": "jane eare",
+    "author": "sharlote brontte",
+    "rate": "4.4",
+    "status": "have read",
+    "id": 1
+  },
+  {
+    "title": "the kite runner",
+    "author": "khalid hosseini",
+    "rate": "4.2",
+    "status": "have read",
+    "id": 2
+  },
+  {
+    "title": "hamlet",
+    "author": "shakespeare",
+    "rate": "4",
+    "status": "have not read",
+    "id": 3
+  },
+  {
+    "title": "1000 splendid suns",
+    "author": "khalid hosseini",
+    "rate": "4.3",
+    "status": "have  read",
+    "id": 4
+  }
+]
